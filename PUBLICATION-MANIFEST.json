@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-03",
+  "hashScope": "Git-normalized file content; excludes this manifest",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 58,
+      "sha256": "9A4F522FC15296F02F9DFA5FB62D90CB58BE034CF1F4680DEF4010C8CCC8D9D6"
+    },
+    {
+      "path": ".gitignore",
+      "size": 230,
+      "sha256": "CABF5C7749B549D8FCB28406E55C4DDCF9BAA5BCC124357E07E2FD2D53379D36"
+    },
+    {
+      "path": "README.md",
+      "size": 3862,
+      "sha256": "665E237E275633B5DDB75EA2F7E1C305CB42E751567900017E5D3AF1ABE177CD"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.txt",
+      "size": 7197,
+      "sha256": "C862A9489844BEB69F2BB8B38115C7F47136F7E8A983AAA7F087D786B4AD9F3B"
+    },
+    {
+      "path": "config/capture-3.8.json",
+      "size": 990,
+      "sha256": "51F1DD6F3699ECE9F49DE87F854D4D6713E348FFED883A9F85B7362E6879267F"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "size": 1029,
+      "sha256": "FB34BE52D9C4E5952D18C8BEBF9BE5D37F02DA059D30842E88E3A99998957914"
+    },
+    {
+      "path": "docs/BUILD.md",
+      "size": 2120,
+      "sha256": "87B1FB2A975A9C3A1B08A22F955F7B92271CC38AEB0F690D21868F1CF53DB5E4"
+    },
+    {
+      "path": "docs/PRIVACY.md",
+      "size": 711,
+      "sha256": "C97FC3848B07A9065893084E5E2AED70A14494004E50C5B0450A4E50F7B69C02"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "size": 871,
+      "sha256": "ABE84CC41CFA47688E8F20D0F50854F13254BA5403EFFC5F0B6902B99BBE161B"
+    },
+    {
+      "path": "native/win-x64/WuwaAchievementStackCapture.dll",
+      "size": 9216,
+      "sha256": "B57CB9137F974AF42AEB733C9C6893CC49BEBD89183275DC05BAC411A8C0A474"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 7343,
+      "sha256": "8525B0324792EF39CDA6D6D47897DDB7C8A04CA2B6AC9AF7B86ABEB2224F3DA5"
+    },
+    {
+      "path": "package.json",
+      "size": 196,
+      "sha256": "E8FAFD2069C2A99D2A74069CB2308F825170B8A89EF6BED50D31B311F9E12608"
+    },
+    {
+      "path": "scripts/Build-Exporter-Gui.ps1",
+      "size": 5838,
+      "sha256": "A09F433EDC7DE8865B21404EA48FFADC066AF17705DB4174009C217063CC531A"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/bridge.cpp",
+      "size": 20591,
+      "sha256": "38DEEC10323D3C3DA4EDD0A1F50B4E41E31CE4BDEC3F42ADECC901D1AFCAF889"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/bridge_diag.cpp",
+      "size": 23285,
+      "sha256": "2C870580EB12910580D2119595ADA8FEAD5138008D8079CE20C00F7AEBD508BA"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/bridge_icall_diag.cpp",
+      "size": 41274,
+      "sha256": "9E2CF2C9504DA5DF9B5AF49CC2C83C00114718DD4829672A6B478623B4152FBD"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/bridge_runtime_diag.cpp",
+      "size": 24886,
+      "sha256": "438AFA66E0CFB6031298D9BF879B44323F5227CAF14C119D322B71E3FEE11626"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/bridge_stack_capture.cpp",
+      "size": 26290,
+      "sha256": "1D35B78BA9B8E70038E0E109A8ADA66230D710C4E8C219E614BBA88B13E225C8"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/build.ps1",
+      "size": 819,
+      "sha256": "99C7EF471D477AA2654BC6C07F4AFC4E6CF7EED608F1EB677D629BF415C7A4B2"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/build_diag.ps1",
+      "size": 828,
+      "sha256": "F3070E2D035B93929538F17D6E35D718838EFDB2467D196B6B21B1A2B39B49B5"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/build_icall_diag.ps1",
+      "size": 835,
+      "sha256": "72CAB9E4DDC51B5A8337EFDC2AC54C541D6A6A0CC3FAEC00D21AD7158381CA41"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/build_runtime_diag.ps1",
+      "size": 826,
+      "sha256": "B3A04176001E3FFB6190D28595BFB0FEF38ADD7BC181BA9992DA918F9EA3371B"
+    },
+    {
+      "path": "src/WuwaAchievementBridge/build_stack_capture.ps1",
+      "size": 2003,
+      "sha256": "4C37FE000DEA213DCA8CFC803C863396943B43C58B96312E9AD2DF916AC43DDA"
+    },
+    {
+      "path": "src/WuwaAchievementFixture/Program.cs",
+      "size": 4507,
+      "sha256": "05749DB1CDC1F0384B10EFF875AA320FD085DDC2E7F27CE7932B1B114BDA13E0"
+    },
+    {
+      "path": "src/WuwaAchievementFixture/WuwaAchievementFixture.csproj",
+      "size": 381,
+      "sha256": "E3F1A9058877C1A26CD299548AA2F574FA0E0F3A510AA940C7E99DBBAF6A2F3C"
+    },
+    {
+      "path": "src/WuwaAchievementGui/Assets/app-icon.png",
+      "size": 992368,
+      "sha256": "3DC7E32395DCA703062D18151D17546B00FC82E59ECA2F29CFA4EC23FB92277C"
+    },
+    {
+      "path": "src/WuwaAchievementGui/GlobalUsings.cs",
+      "size": 24,
+      "sha256": "9EB56B713F4BD450C169F140E74FF7B6D5E456F3742A30188B947223D01628E4"
+    },
+    {
+      "path": "src/WuwaAchievementGui/MainWindow.xaml",
+      "size": 27315,
+      "sha256": "06AE1D9020385923EAB0BE4A4E0835C9D346749191E7DDE00CF5B180486F31D2"
+    },
+    {
+      "path": "src/WuwaAchievementGui/MainWindow.xaml.cs",
+      "size": 22764,
+      "sha256": "73EB52744C085100FAC5369BA6782641717E2A6BA5B04EB64041B5D7425EBEA4"
+    },
+    {
+      "path": "src/WuwaAchievementGui/Program.cs",
+      "size": 8890,
+      "sha256": "E81DB8B738123C9A001AD4704183DEB93AAFC4B6F277BFE36FFC6E65CE6C9072"
+    },
+    {
+      "path": "src/WuwaAchievementGui/README-使用说明.md",
+      "size": 1935,
+      "sha256": "45A690CAA83649E97F5614C097BC43E7C78683CE806571B991E9F953931EF77A"
+    },
+    {
+      "path": "src/WuwaAchievementGui/RuntimeBridge.cs",
+      "size": 2706,
+      "sha256": "A83C32760EC4E5A7AD79A50B573DD3F890E42476FF43828884AFB793F733D7E0"
+    },
+    {
+      "path": "src/WuwaAchievementGui/SettingsStore.cs",
+      "size": 1233,
+      "sha256": "F9639B6CD36EA0F4C6E11523126906270A0C873095AD1E1A22DEB9B438ADD51D"
+    },
+    {
+      "path": "src/WuwaAchievementGui/THIRD-PARTY-NOTICES.txt",
+      "size": 7197,
+      "sha256": "C862A9489844BEB69F2BB8B38115C7F47136F7E8A983AAA7F087D786B4AD9F3B"
+    },
+    {
+      "path": "src/WuwaAchievementGui/UiLogWriter.cs",
+      "size": 1593,
+      "sha256": "F827531826C2AFFE00E6DF665EACA2D74BD9017CE17F8B77E5A2B5D65949034E"
+    },
+    {
+      "path": "src/WuwaAchievementGui/WebManagerRuntime.cs",
+      "size": 5412,
+      "sha256": "D26A51F59828CFB742010F1F94CFCCF13402E8533A1FDA0C4222E11B003F35E6"
+    },
+    {
+      "path": "src/WuwaAchievementGui/WindowsShell.cs",
+      "size": 1284,
+      "sha256": "2F300BF996D655CEEC26F02CDEC6D91090D3E3F3B048BA3B3C337D11EDA19342"
+    },
+    {
+      "path": "src/WuwaAchievementGui/WuwaAchievementGui.csproj",
+      "size": 2003,
+      "sha256": "1FDFF9ABAC9B1201382D4C1D18378CE87405FBE7D5D74983D2D7FEA3CDCA7FAC"
+    },
+    {
+      "path": "src/WuwaAchievementManager/build_manager.py",
+      "size": 22027,
+      "sha256": "61155DF98E60ABDEE15BD8BDF5DF01894C35132568E142F613537AAFD92EC3F1"
+    },
+    {
+      "path": "src/WuwaAchievementManager/web/app.css",
+      "size": 11849,
+      "sha256": "22A31F82C01175542F8D6E0AE2CEBD7BD9C172023473F30DF8C0A8B96490A7C9"
+    },
+    {
+      "path": "src/WuwaAchievementManager/web/app.js",
+      "size": 21687,
+      "sha256": "7FE6C42021973AB697B5B9B9AC32B765677C05C55DFBBD418266777DAC5A3F09"
+    },
+    {
+      "path": "src/WuwaAchievementManager/web/index.html",
+      "size": 3823,
+      "sha256": "EC479CA7DD9AB688764FDED408662A37B30EDB2166FCE580D5DB3BDD010D9F9C"
+    },
+    {
+      "path": "src/WuwaAchievementManager/web/latest-capture.js",
+      "size": 39,
+      "sha256": "0E4491D210ED9A5C662C6DAE9F734D7E1492604752201A5562381AB1ACAB43F8"
+    },
+    {
+      "path": "src/WuwaAchievementOfflineGui/Program.cs",
+      "size": 8760,
+      "sha256": "7258DBBEE1D8DF460589EB01F0F87A7E25EDE585575183E62D6C4BCB722ECE0C"
+    },
+    {
+      "path": "src/WuwaAchievementOfflineGui/WuwaAchievementOfflineGui.csproj",
+      "size": 1122,
+      "sha256": "25AC8F4BC493A9B335E2A014057F3B9DB586582B10EAF6E68F8520DF7266C4E8"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/AchievementCaptureApi.cs",
+      "size": 2096,
+      "sha256": "A064A9FCA22F6BB5DE02A75D39FE7A89795BE22722CD5996565B31039F0B7A86"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/AchievementProtobufCarver.cs",
+      "size": 7193,
+      "sha256": "5427BBDB9DE7FBEC0402C7F4BE91206F98A36A4EBC38EBC3FC8E52992F0E160A"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/AchievementProtocolProfiles.cs",
+      "size": 4434,
+      "sha256": "C4E09028B98C535346F6B77592C14D57D190B95AF20399B1DBF74E85B9424068"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/AchievementResponseExporter.cs",
+      "size": 10162,
+      "sha256": "6880D7A129934DD446248353F5AB5E8FB5763DB807FC3A5C12D1BA9C4259C8C0"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/AesKeyFileBuilder.cs",
+      "size": 1579,
+      "sha256": "DA0E99107EB7D647736935341EFF41ED58E3CF4BED259DA7AE2099CC1CDB9792"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/IniPayloadDecryptor.cs",
+      "size": 5306,
+      "sha256": "0412AED087012828A4E9223B88918236A88139DFA4802009438D77396C9A0967"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/KcpDiagnostics.cs",
+      "size": 6175,
+      "sha256": "D6FE9B65A5E90C140C75309E03499EE6859A3AAAE83BD7B421FBDB8FD09C62D0"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/LiveAchievementScanner.cs",
+      "size": 19704,
+      "sha256": "017061B026D2FAE39855FAFCC66E2DC363F881F90D0E22FAF8B042ADCE2B06A7"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/ManagedStartupHookAttach.cs",
+      "size": 2468,
+      "sha256": "613A3C2871A31F30016884D165A352CCA2FF63D59A842577F9E432028C1C9E83"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/MinidumpScanner.cs",
+      "size": 24468,
+      "sha256": "93DA5B1B5BF7CB59C4E4EEBFABF2DB756C89145B372804E0B6138148001A3665"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/PayloadDecryptor.cs",
+      "size": 4012,
+      "sha256": "657822EBFE61B16AB197C4AE952D9690C1047346D227442C16D19F7062D08562"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/PayloadExtractor.cs",
+      "size": 4974,
+      "sha256": "C922AB54D96554EECEB102006C6672BE3461408010A21BBB388324907326534F"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/PcapReader.cs",
+      "size": 5886,
+      "sha256": "409F6B98909A958098CA47A2062ADA7E2502C5D44365E591CFB7E964CA2B8430"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/PeImportInspector.cs",
+      "size": 5519,
+      "sha256": "53755F6A6F11C850CD500EDB321F9F66C294ECF3817F166408F00999D75B71E4"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/PeUnwrapper.cs",
+      "size": 1550,
+      "sha256": "0A121697C9A1595E409F0F1C300E8C6C37254F94EF5A03E62EA24218C574034F"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/ProbeAnalyzer.cs",
+      "size": 20196,
+      "sha256": "801D1134A73F16151777A73DCE1A64D0651215DC85C152B8EB6B805ADBE866EC"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/Program.cs",
+      "size": 16632,
+      "sha256": "CB9D733CA664C64C4B9DEE984D4413D5A130B991A06B469431341754223B0643"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/RsaSessionKeyProbe.cs",
+      "size": 11524,
+      "sha256": "81F11DF4F0B6593C1DFBBA812E716C48F82379A33D0BFDDEFCC43FE9475697FE"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/SyntheticTests.cs",
+      "size": 17865,
+      "sha256": "A55B6514BFF7D2C59218AED1EAE662A096518617530DCEC2DF7A9058AD6AC89F"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/UdpDiagnostics.cs",
+      "size": 2361,
+      "sha256": "8C693AE4277B46AB09D522CDDA4FB64DA78A410E4B15A2444183CC3175A83B79"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/WuwaHeaderProbe.csproj",
+      "size": 747,
+      "sha256": "C308BE6D61CFB5C73E8B4260C8ACDD33DF8CA50BFC1AD7A7904D0592853E721C"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/YaeStyleAchievementCapture.cs",
+      "size": 20036,
+      "sha256": "2F79951347580FB6877FD1558EB323AC0008D3E4FFCBE381536C9F1F5338D82A"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/lib/Microsoft.Diagnostics.NETCore.Client.dll",
+      "size": 370960,
+      "sha256": "80FA7F36AF365B3F1E1CDA61D7B6432FE6B0536BD78A7913D72C8E67E4CC1D55"
+    },
+    {
+      "path": "src/WuwaHeaderProbe/lib/Microsoft.Extensions.Logging.Abstractions.dll",
+      "size": 145672,
+      "sha256": "05813E1E46887A40D8960B84C91674BC24BFADE61217436D397E6DCFEABB7142"
+    },
+    {
+      "path": "tests/web.cjs",
+      "size": 5737,
+      "sha256": "F208E7F24FB157A5D1031BE705B33ED6F49E896FD7EDCE82B237692DF8D544C3"
+    },
+    {
+      "path": "web/app.css",
+      "size": 11849,
+      "sha256": "22A31F82C01175542F8D6E0AE2CEBD7BD9C172023473F30DF8C0A8B96490A7C9"
+    },
+    {
+      "path": "web/app.js",
+      "size": 21687,
+      "sha256": "7FE6C42021973AB697B5B9B9AC32B765677C05C55DFBBD418266777DAC5A3F09"
+    },
+    {
+      "path": "web/data/data.js",
+      "size": 623223,
+      "sha256": "9D04A57DD756DBDACC6C2AF4138F89329D5F266A2C003682E07B6693868F6C68"
+    },
+    {
+      "path": "web/data/latest-capture.js",
+      "size": 39,
+      "sha256": "0E4491D210ED9A5C662C6DAE9F734D7E1492604752201A5562381AB1ACAB43F8"
+    },
+    {
+      "path": "web/index.html",
+      "size": 3823,
+      "sha256": "EC479CA7DD9AB688764FDED408662A37B30EDB2166FCE580D5DB3BDD010D9F9C"
+    }
+  ]
+}

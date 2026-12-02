@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DebugType>none</DebugType>
+    <AssemblyName>鸣潮成就管理器-3.8-离线版</AssemblyName>
+    <CatalogDirectory Condition="'$(CatalogDirectory)' == ''">$(MSBuildProjectDirectory)/../../web</CatalogDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(CatalogDirectory)/index.html" LogicalName="index.html" />
+    <EmbeddedResource Include="$(CatalogDirectory)/app.js" LogicalName="app.js" />
+    <EmbeddedResource Include="$(CatalogDirectory)/app.css" LogicalName="app.css" />
+    <EmbeddedResource Include="$(CatalogDirectory)/data/data.js" LogicalName="catalog.js" />
+    <EmbeddedResource Include="$(CatalogDirectory)/data/latest-capture.js" LogicalName="blank-import.js" />
+  </ItemGroup>
+</Project>

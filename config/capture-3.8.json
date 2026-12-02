@@ -1,0 +1,32 @@
+{
+  "version": "3.8",
+  "status": "local-live-capture-confirmed",
+  "image": {
+    "name": "Client-Win64-Shipping.exe",
+    "size": 166892824,
+    "sha256": "38B3980F0436D8EAD42A0FF8C45C183936ED02CD8B4B33944A03316B68CFD887"
+  },
+  "protocolEvidence": {
+    "resourceVersion": "3.8.15",
+    "unwrappedProtocolSha256": "5373EB6410607735CA77D0CFC2B504599C1B5428C718FA5290D09984B30AE91D",
+    "infoRequest": 22315,
+    "infoResponse": 19753,
+    "updateRequest": 28975,
+    "updateResponse": 22115,
+    "groupsField": 12,
+    "starsField": 10,
+    "finishedField": 2
+  },
+  "bridge": {
+    "size": 9216,
+    "sha256": "B57CB9137F974AF42AEB733C9C6893CC49BEBD89183275DC05BAC411A8C0A474"
+  },
+  "keysCommit": "21757cc025d5c7660fa4ad485411f4c5e35aa025",
+  "verification": {
+    "resourceInspection": true,
+    "isolatedExeSmoke": true,
+    "syntheticHookCapture": true,
+    "realGameCapture": true,
+    "note": "Original account captures remain private; public tests use synthetic fixtures."
+  }
+}

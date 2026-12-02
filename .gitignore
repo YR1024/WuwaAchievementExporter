@@ -1,0 +1,24 @@
+# Local build products and private account data
+**/bin/
+**/obj/
+**/__pycache__/
+.vs/
+**/.vs/
+.idea/
+node_modules/
+work/
+dist/
+artifacts/
+captures/
+**/captures/
+*.log
+*.pdb
+*.user
+*.suo
+*.db
+*.sqlite*
+.env
+.env.*
+*.pfx
+*.pem
+*.key

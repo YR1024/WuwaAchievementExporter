@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ValidateExecutableReferencesMatchSelfContained>false</ValidateExecutableReferencesMatchSelfContained>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <AssemblyName>鸣潮成就导出器</AssemblyName>
+    <RootNamespace>WuwaAchievementGui</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WPF-UI" Version="4.3.0" />
+    <ProjectReference Include="..\WuwaHeaderProbe\WuwaHeaderProbe.csproj" />
+    <None Remove="Assets\app-icon.png" />
+    <Resource Include="Assets\app-icon.png" />
+    <EmbeddedResource Include="..\..\native\win-x64\WuwaAchievementStackCapture.dll"
+                      LogicalName="WuwaAchievementGui.WuwaAchievementStackCapture.dll" />
+    <EmbeddedResource Include="..\WuwaAchievementManager\web\index.html"
+                      LogicalName="WuwaAchievementGui.Manager.index.html" />
+    <EmbeddedResource Include="..\WuwaAchievementManager\web\app.css"
+                      LogicalName="WuwaAchievementGui.Manager.app.css" />
+    <EmbeddedResource Include="..\WuwaAchievementManager\web\app.js"
+                      LogicalName="WuwaAchievementGui.Manager.app.js" />
+    <EmbeddedResource Include="..\WuwaAchievementManager\web\latest-capture.js"
+                      LogicalName="WuwaAchievementGui.Manager.data.latest-capture.js" />
+    <EmbeddedResource Include="..\..\web\data\data.js"
+                      LogicalName="WuwaAchievementGui.Manager.data.data.js" />
+  </ItemGroup>
+</Project>

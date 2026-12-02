@@ -1,0 +1,11 @@
+{
+  "name": "wuwa-achievement-exporter-tests",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "test": "node tests/web.cjs"
+  },
+  "devDependencies": {
+    "linkedom": "0.18.12"
+  }
+}
